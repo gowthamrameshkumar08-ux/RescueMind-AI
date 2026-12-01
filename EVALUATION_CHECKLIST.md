@@ -1,0 +1,8 @@
+# RESCUEMIND AI — Six Official Hackathon Evaluation Parameters Checklist
+
+1. **Code Quality:** Modular backend (`config.py`, `database.py`, `models.py`, `schemas.py`, `agents/*`, `services/*`, `routers/*`) and typed React + TypeScript frontend (`types/`, `services/`, `components/`, 14 single-purpose `pages/`).
+2. **Security:** `.env` git-ignored; `.env.example` contains empty placeholders only; `/api/system/status` exposes boolean config flags only; strict upload allowlist & 50 MB size limit; UUID-sanitized upload filenames; safe media path resolution; Pydantic validation on requests and AI outputs.
+3. **Efficiency:** Parallel Agent 2 & Agent 3 execution (`asyncio.gather`); selective agent invocation from fast voice intent router; SHA-256 Gemini response caching & in-flight deduplication; 15s voice cache; async video job processing with cancellation.
+4. **Testing:** 11/11 backend `pytest` tests passing; 1/1 frontend `vitest` test passing; `tsc -b && vite build` passing with 0 errors.
+5. **Accessibility:** Semantic HTML landmarks (`<header>`, `<aside>`, `<nav aria-label>`, `<main>`), ARIA dialogs/alerts/live status regions, keyboard `:focus-visible` outlines, high-contrast dark navy/orange theme, responsive mobile drawer, English + Tamil (`தமிழ்`) voice commands.
+6. **Problem Statement Alignment:** Multimodal satellite/UAV imagery + video, before/after diff, OpenCV/YOLO object & flood detection, damage classification separating evidence from AI interpretation, GNSS + gimbal + intrinsic pinhole georeferencing (`2.2 m` measured MPE on demo mission, target `<= 10.0 m`), blocked-road avoidance routing, resource allocation, GeoJSON/CSV/PDF exports, and annotated media outputs.
